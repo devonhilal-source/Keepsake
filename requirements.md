@@ -1,0 +1,5 @@
+# Keepsake product requirements
+
+Build a unified premium, responsive digital memory and gifting platform with a warm ivory, cream, forest-green, sage, champagne-gold and charcoal identity. Use editorial serif display typography, readable sans-serif UI, generous whitespace, thoughtful photo compositions, subtle depth and restrained motion. Avoid generic dashboards, excessive gradients and repetitive rounded-card grids.
+
+Provide a landing page and shared navigation for Memory Line, Gift Tree, Celebrations, Yearbook, Explore and My Keepsakes. Make the Memory Line the signature: chronological Jan–Dec memories, month filtering, lights/string motif, contributor/date/caption metadata, selectable photos and an elegant detail view. Include experience previews and interactive controls for a creation wizard, invite/contribution view, gift interaction/customization, celebration and yearbook views, library, responsive mobile navigation, empty states and meaningful sample content. All experiences are connected within one product; prototype interactions should work locally without implying that demo interactions persist to a live account.

@@ -1,0 +1,354 @@
+KEEPSAKE
+
+Complete Product Design and UI/UX Brief
+
+Design a premium, responsive web application called KEEPSAKE.
+
+Keepsake is an interactive digital memory and gifting platform. It allows individuals and groups to create beautiful shared experiences around photographs, messages, celebrations, gifts and important moments.
+
+The platform should make digital interactions feel personal, meaningful and memorable.
+
+This is not a conventional social media platform, photo gallery or SaaS dashboard. It should feel like a beautifully designed digital space where people preserve and share experiences.
+
+1. PRODUCT VISION
+
+Design a unified platform with four main experiences:
+
+1. Memory Line
+2. Gift Tree
+3. Celebrations
+4. Yearbook
+
+All experiences must share one consistent design system, navigation structure and visual identity.
+
+Users should be able to create experiences individually or collaboratively.
+
+Creators should be able to invite contributors through shareable invitation links. Visitors should have a smooth experience joining and participating.
+
+2. VISUAL IDENTITY
+
+Create a distinctive visual language.
+
+Colour palette:
+
+- Warm ivory: #F3F1E9
+- Soft cream: #FAF9F4
+- Forest green: #193B2F
+- Muted sage: #A7B19B
+- Champagne gold: #C8A66A
+- Warm charcoal: #30352F
+
+Typography:
+
+- Elegant serif typography for major headings.
+- Clean sans-serif typography for navigation and interface elements.
+- Comfortable line heights and generous whitespace.
+
+Visual direction:
+
+- A combination of realistic 3D objects and refined 2D interfaces.
+- Soft shadows and subtle depth.
+- Delicate lighting effects.
+- Beautiful photographic compositions.
+- Natural, fluid animations.
+- Sophisticated micro-interactions.
+
+Avoid:
+
+- Generic dashboard layouts.
+- Excessive gradients.
+- Oversized rounded cards everywhere.
+- Unnecessary decorative elements.
+- Generic AI-generated SaaS aesthetics.
+
+3. MAIN WEBSITE AND LANDING PAGE
+
+Design a complete homepage.
+
+Include:
+
+Navigation:
+
+- Keepsake logo.
+- Home.
+- Explore.
+- Experiences.
+- My Keepsakes.
+- Sign in.
+- Create a Keepsake.
+
+Hero section:
+
+- A memorable headline.
+- A short product introduction.
+- Primary CTA: Create a Keepsake.
+- Secondary CTA: Explore Experiences.
+- An attractive interactive-looking 3D composition combining photographs, decorative objects and memory elements.
+
+Experience showcase:
+Introduce the four experiences with distinctive visual previews.
+
+Include:
+
+- Memory Line.
+- Gift Tree.
+- Celebrations.
+- Yearbook.
+
+How it works:
+Explain how users create, invite, contribute and revisit their experiences.
+
+Closing section:
+A memorable invitation to create something worth keeping.
+
+4. MEMORY LINE
+
+This is the signature experience. Give it special attention.
+
+Concept:
+
+A collaborative visual timeline of memories collected over a year.
+
+The central visual should resemble photographs hanging from a decorative string of fairy lights.
+
+Imagine a beautifully arranged collection of photographs, each attached to a small clip along a gently curved string.
+
+Features:
+
+- January through December timeline.
+- Photographs positioned chronologically.
+- Small decorative lights between photographs.
+- Realistic photo clips and hanging effects.
+- Contributor names.
+- Photograph dates.
+- Personal captions.
+- Optional messages and audio memories.
+- Month filtering.
+- Chronological viewing mode.
+- Interactive photograph previews.
+- Full photograph viewer.
+- Smooth scrolling and transitions.
+
+Clicking a photograph should open an elegant detail view containing:
+
+- Full photograph.
+- Date.
+- Contributor.
+- Caption.
+- Reactions.
+- Optional voice message.
+
+Photo contributions:
+
+- Upload multiple photographs.
+- Automatic date extraction from image metadata when available.
+- Manual date correction.
+- Contributor identification.
+- Optional personal message.
+
+Create a beautiful empty state for collections that have not received contributions.
+
+5. GIFT TREE
+
+Create an immersive interactive 3D gifting experience.
+
+Concept:
+
+A beautifully rendered Christmas tree where each decoration or gift represents a personal message.
+
+Features:
+
+- Realistic 3D Christmas tree.
+- Rotatable 3D scene.
+- Interactive ornaments.
+- Gift boxes beneath the tree.
+- Personalised messages.
+- Customisable gift shapes.
+- Different materials and colours.
+- Custom ribbons and decorations.
+- Gift opening animations.
+- Scheduled gift reveals.
+
+Users should be able to click individual gifts or ornaments to reveal their messages.
+
+The interface should combine a realistic 3D scene with elegant 2D customisation panels.
+
+6. CELEBRATIONS
+
+A dedicated experience for personal milestones.
+
+Support:
+
+- Birthdays.
+- Graduations.
+- Anniversaries.
+- Weddings.
+- Achievements.
+- Other special occasions.
+
+Features:
+
+- Personalised celebration pages.
+- Photo collections.
+- Messages from friends and family.
+- Custom themes.
+- Interactive decorations.
+- Countdown elements.
+- Optional scheduled reveals.
+
+Each celebration should have a distinct atmosphere while retaining the Keepsake visual identity.
+
+7. YEARBOOK
+
+A personalised annual memory experience.
+
+Concept:
+
+Turn a collection of photographs and contributions into a beautiful visual recap of an entire year.
+
+Features:
+
+- Monthly highlights.
+- Important moments.
+- Favourite photographs.
+- Personal achievements.
+- Group memories.
+- Statistics and milestones.
+- A chronological story.
+- Interactive transitions between months.
+
+The experience should feel like exploring a beautifully designed digital annual.
+
+8. CREATE EXPERIENCE FLOW
+
+Design an intuitive creation wizard.
+
+Users should be able to:
+
+1. Choose an experience type.
+2. Enter a title.
+3. Add a description.
+4. Choose an appropriate theme.
+5. Configure visibility.
+6. Set contribution permissions.
+7. Configure dates and reveal schedules.
+8. Create the experience.
+9. Generate an invitation link.
+
+Keep the process simple and visually engaging.
+
+9. INVITATIONS AND CONTRIBUTIONS
+
+Design the complete invitation experience.
+
+A visitor opening an invitation should see:
+
+- A personalised welcome.
+- The experience title.
+- A preview.
+- Creator information.
+- A clear participation action.
+
+Contributors should be able to:
+
+- Upload photographs.
+- Add messages.
+- Add captions.
+- Record optional voice notes.
+- See their contributions.
+
+Design contribution permissions and empty states.
+
+10. USER DASHBOARD
+
+Create a personal Keepsake library.
+
+Include:
+
+- Created experiences.
+- Experiences joined.
+- Drafts.
+- Recent activity.
+- Upcoming reveals.
+- Shared invitations.
+
+Use an elegant editorial layout instead of a conventional analytics dashboard.
+
+11. RESPONSIVE DESIGN
+
+Design for:
+
+- Desktop.
+- Tablet.
+- Mobile.
+
+Mobile should receive special attention.
+
+The Memory Line should adapt to narrow screens without losing its visual identity.
+
+The 3D Gift Tree should remain usable on touch devices.
+
+12. DESIGN SYSTEM
+
+Create reusable components:
+
+- Navigation.
+- Buttons.
+- Cards.
+- Modal windows.
+- Photo frames.
+- Timeline elements.
+- Upload interfaces.
+- Invitation panels.
+- Message displays.
+- Theme selectors.
+- Empty states.
+- Loading states.
+- Notification elements.
+
+Maintain consistent typography, spacing, colours and interaction patterns.
+
+13. INTERACTION AND PROTOTYPING
+
+Where possible, make the prototype interactive.
+
+Demonstrate:
+
+- Navigation between experiences.
+- Photograph selection.
+- Month filtering.
+- Photograph detail views.
+- Gift selection.
+- Gift customisation.
+- Creation wizard navigation.
+- Invitation previews.
+- Responsive navigation.
+
+Use realistic sample content and photographs.
+
+Do not make every screen a static presentation.
+
+14. DESIGN DELIVERABLES
+
+Create a cohesive multi-page application design.
+
+Prioritise these screens:
+
+1. Main landing page.
+2. Memory Line collection page.
+3. Individual memory detail view.
+4. Create experience wizard.
+5. Invitation and contribution page.
+6. Gift Tree experience.
+7. Celebrations page.
+8. Yearbook experience.
+9. User dashboard.
+10. Mobile versions of the primary experiences.
+
+The final result should look like a polished, premium digital product ready for implementation.
+
+Design the application as one unified product, not separate websites.
+
+The most important design principle:
+
+KEEP THE MOMENTS CLOSE.
